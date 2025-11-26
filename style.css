@@ -1,0 +1,101 @@
+/* style.css - SISAIP */
+
+/* TABLA HORARIO AIP */
+#horarioTable select,
+#horarioTable input[type="text"],
+#horarioTable input[type="time"],
+#horarioTable input[type="date"],
+#horarioTable input[type="number"] {
+    width: 100%;
+    min-width: 140px;
+    padding: 6px 10px;
+    font-size: 14px;
+    color: #141313;
+    background-color: #e8e59f;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+}
+
+#horarioTable td {
+    padding: 10px !important;
+    vertical-align: middle;
+}
+
+#horarioTable thead th {
+    background-color: #343a40 !important;
+    color: #fff !important;
+    font-size: 14px;
+    padding: 10px;
+}
+
+#horarioTable tr {
+    height: 55px;
+}
+
+#horarioTable select:hover,
+#horarioTable input:hover {
+    border-color: #007bff;
+}
+
+#horarioTable select {
+    appearance: auto !important;
+}
+
+/* Select y fecha arriba de la tabla */
+#selectDia, #inputFecha {
+    margin-right: 10px;
+}
+
+/* --- COMPATIBILIDAD CELULAR + LAPTOP --- */
+
+/* Habilita scroll horizontal en celular sin romper diseño */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+}
+
+/* Columna "Hora" fija para que NO desaparezca al deslizar */
+#horarioTable th:first-child,
+#horarioTable td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 10;
+    background: #ffffff;
+    font-weight: bold;
+    min-width: 100px;
+}
+
+/* Evitar que los selects se aplasten en celulares */
+#horarioTable select {
+    min-width: 120px !important;
+}
+
+/* Ajuste para pantallas pequeñas */
+@media (max-width: 768px) {
+    #horarioTable select {
+        min-width: 110px !important;
+        font-size: 13px;
+        padding: 5px;
+    }
+
+    #horarioTable td {
+        padding: 6px !important;
+    }
+}
+
+/* Estilos para modales */
+.modal-body table {
+    font-size: 14px;
+}
+
+/* Badge personalizado para día de la semana */
+.badge-custom {
+    font-size: 16px;
+    padding: 8px 12px;
+}
+
+/* Input número en tabla Ingreso AIP */
+#ingresoTable input[type="number"] {
+    width: 80px;
+}
